@@ -1,8 +1,8 @@
-**Minecraft Runtime Observer — by NeverSleep Studio**
+**Runtime Observer for Minecraft**
 
 *Give your coding agent eyes inside Minecraft.*
 
-An independent NeverSleep Studio project. No affiliation with, endorsement by, or approval from Mojang or Microsoft.
+An independent community project. No affiliation with, endorsement by, or approval from Mojang or Microsoft.
 
 [Русский](README.ru.md)
 
