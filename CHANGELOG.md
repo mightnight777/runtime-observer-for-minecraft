@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 (2026-12-06)
 
 - Publish a standalone Minecraft Java Edition observation skill for Codex and Claude Code.
 - Collect bounded log excerpts and screenshots with explicit source and freshness metadata.
