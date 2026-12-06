@@ -1,0 +1,6 @@
+interface:
+  display_name: "Minecraft Runtime Observer"
+  short_description: "Inspect Minecraft test screenshots, logs and bot state"
+  default_prompt: "Use $minecraft-runtime-observer to collect and review evidence from my authorized Minecraft test."
+policy:
+  allow_implicit_invocation: false
