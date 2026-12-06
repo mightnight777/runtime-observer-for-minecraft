@@ -185,7 +185,7 @@ class ObserverTests(unittest.TestCase):
 
         def opened(path):
             stream = original_open(path)
-            return TruncateAtExcerpt(stream) if path == log else stream
+            return TruncateAtExcerpt(stream) if path.samefile(log) else stream
 
         output = self.root / 'snapshot'
         stdout = io.StringIO()
